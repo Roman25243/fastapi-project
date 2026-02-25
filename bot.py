@@ -11,12 +11,13 @@ from telegram.ext import (
 )
 
 from memory_storage import MemoryStorage
+from file_storage import FileStorage
 
 load_dotenv()
 TOKEN = os.getenv("BOT_TOKEN")
 
 
-storage = MemoryStorage()
+storage = FileStorage()
 
 # Команда /start
 
