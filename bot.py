@@ -9,15 +9,13 @@ from telegram.ext import (
     ContextTypes,
     filters,
 )
-
-from memory_storage import MemoryStorage
-from file_storage import FileStorage
-
+from sheets_storage import GoogleSheetsStorage
+storage = GoogleSheetsStorage()
 load_dotenv()
 TOKEN = os.getenv("BOT_TOKEN")
 
 
-storage = FileStorage()
+
 
 # Команда /start
 
