@@ -9,9 +9,15 @@ from telegram.ext import (
     ContextTypes,
     filters,
 )
+
+from memory_storage import MemoryStorage
+from file_storage import FileStorage
 from sheets_storage import GoogleSheetsStorage
-storage = GoogleSheetsStorage()
+from postgres_storage import PostgresStorage
+
 load_dotenv()
+
+storage = PostgresStorage()
 TOKEN = os.getenv("BOT_TOKEN")
 
 
